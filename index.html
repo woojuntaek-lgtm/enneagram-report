@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f4e5f">
+<meta name="description" content="정필 수심명이 에니어그램 결과를 직접 읽고 해석해 드리는 상세 보고서. 화상 통화 없이 보고서와 서면 해석, 질문 답변으로 진행합니다.">
+<title>에니어그램 상세 보고서 · 맞춤 해석</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="정필 수심명">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="에니어그램 상세 보고서 · 맞춤 해석">
+<meta property="og:description" content="정필 수심명이 에니어그램 결과를 직접 읽고 해석해 드리는 상세 보고서. 화상 통화 없이 보고서와 서면 해석, 질문 답변으로 진행합니다.">
+<meta property="og:url" content="https://woojuntaek-lgtm.github.io/enneagram-report/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e5f'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f4efe4' font-family='sans-serif' font-weight='700'%3E%EC%97%90%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#f2f6f7;--card:#fff;--ink:#1d2a2f;--dim:#64767d;--line:#dbe5e8;--pri:#1f4e5f;--pri2:#e1eef2;--acc:#b45309;--r:16px}
+@media (prefers-color-scheme:dark){:root{--bg:#11181b;--card:#1a2327;--ink:#e4eef1;--dim:#93a7ae;--line:#2c3a40;--pri:#7cc4da;--pri2:#1f343b;--acc:#fbbf24}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+header{padding:calc(18px + env(safe-area-inset-top)) 16px 6px;max-width:640px;margin:0 auto}
+header .brand{font-size:12.5px;color:var(--dim);letter-spacing:.04em}
+header h1{margin:4px 0 2px;font-size:23px;color:var(--pri);line-height:1.35}
+header p{margin:0;color:var(--dim);font-size:14px}
+main{max-width:640px;margin:0 auto;padding:10px 12px 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:12px}
+.card h2{font-size:16px;margin:0 0 10px}
+.card p{margin:0 0 8px}
+ol,ul{margin:0;padding-left:20px}li{margin:4px 0}
+.price{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:baseline}
+.price b{font-size:15px}.price span{font-weight:700;color:var(--pri);white-space:nowrap}
+.price small{grid-column:1/-1;color:var(--dim);font-size:13px;margin:-4px 0 6px}
+.btn{display:flex;align-items:center;justify-content:center;border:1px solid var(--pri);background:var(--pri);color:#fff;border-radius:12px;padding:12px 14px;font:inherit;font-weight:700;text-decoration:none;min-height:48px;margin-top:10px}
+@media (prefers-color-scheme:dark){.btn{color:#0d1a1e}}
+.btn.sub{background:var(--card);color:var(--ink);border-color:var(--line)}
+.note{background:var(--pri2);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
+.dim{color:var(--dim)}.small{font-size:13px}
+footer{max-width:640px;margin:0 auto;padding:0 16px 30px;color:var(--dim);font-size:12.5px;text-align:center}
+footer a{color:inherit}
+</style></head><body>
+<header>
+  <div class="brand">정필 수심명 · 온새미심리상담소</div>
+  <h1>에니어그램 상세 보고서 · 맞춤 해석</h1>
+  <p>1,000건 넘는 에니어그램 결과를 직접 읽어 온 정필 수심명이, 당신의 결과를 한 사람의 이야기로 풀어 드립니다.</p>
+</header>
+<main>
+  <section class="card" id="partner" hidden style="border-color:var(--acc)">
+    <h2 id="pTitle"></h2>
+    <p id="pBody"></p>
+  </section>
+
+  <section class="card">
+    <h2>무엇을 받나요</h2>
+    <ul>
+      <li><b>상세 보고서 PDF</b> — 9유형 점수, 기본유형과 날개, 성장·스트레스 방향, 힘의 중심, 행동방식·조화집단·자아의식, 본능 하위유형</li>
+      <li><b>맞춤 해석 2~3쪽</b> — 점수표가 아니라, 정필 수심명이 결과 전체를 읽고 직접 쓴 해석</li>
+      <li><b>질문 답변 <span id="qaN">2</span>회</b> — 보고서를 읽고 궁금한 점을 보내시면 글로 답해 드립니다</li>
+    </ul>
+    <div class="note">화상 통화나 약속 시간 없이 진행합니다. 편한 때 읽고, 편한 때 질문하시면 됩니다.</div>
+  </section>
+
+  <section class="card">
+    <h2>진행 순서</h2>
+    <ol>
+      <li><b>신청</b> — 아래 신청 창구로 원하는 상품과 검사 방법을 알려 주세요.</li>
+      <li><b>결제</b> — 안내받은 계좌로 입금하시면 작업을 시작합니다.</li>
+      <li><b>검사</b> — 두 가지 중 하나로 합니다.
+        <ul>
+          <li><b>정식 검사지</b>: 상담소가 보내 드리는 에니어그램 정식 검사지에 답해 돌려보냅니다.</li>
+          <li><b>무료 앱</b>: <a href="https://woojuntaek-lgtm.github.io/enneagram-quick/">에니어그램 빠른 체크</a>에서 정밀 체크(81문항)와 본능 하위유형까지 마치고, 결과 화면의 '응답 코드 복사'로 받은 코드를 보내 주세요.</li>
+        </ul></li>
+      <li><b>받기</b> — <span id="days">3</span>일 안에 보고서 PDF와 맞춤 해석을 보내 드립니다.</li>
+      <li><b>질문</b> — 받은 날부터 <span id="qaDays">14</span>일 안에 질문을 보내시면 글로 답해 드립니다.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>상품과 가격</h2>
+    <div class="price" id="price"></div>
+  </section>
+
+  <section class="card">
+    <h2>신청하기</h2>
+    <p>원하는 상품, 검사 방법(정식 검사지 또는 무료 앱), 보고서에 쓸 호칭(예: 김○○ 님)을 보내 주세요. 실명이 아니어도 괜찮습니다. 아래 버튼을 누르면 적을 항목이 들어간 메일 창이 열립니다.</p>
+    <div id="apply"></div>
+  </section>
+
+  <section class="card">
+    <h2>환불 기준</h2>
+    <ul>
+      <li>작업을 시작하기 전: 전액 환불</li>
+      <li>보고서를 보낸 뒤: 보고서는 환불되지 않으며, 아직 보내지 않은 추가 상품(음성 해설)은 환불</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>개인정보와 안내</h2>
+    <ul class="small">
+      <li>무료 앱의 응답 코드에는 응답 숫자만 들어 있고 이름이나 연락처는 없습니다.</li>
+      <li>신청 때 받은 연락처와 호칭은 보고서 전달과 질문 답변에만 쓰고, 답변 기간이 끝나면 지웁니다.</li>
+      <li>이 보고서는 자기이해를 돕는 참고 자료이며 의학적·임상적 진단이 아닙니다. 채용·평가·진단 용도로 쓰지 마세요.</li>
+      <li>마음이 많이 힘든 상태라면 보고서보다 전문 상담을 먼저 권합니다.</li>
+    </ul>
+  </section>
+</main>
+<footer>정필 수심명 · 온새미심리상담소 · <a href="https://blog.naver.com/omyman">블로그</a></footer>
+<script>
+/* ===== 운영 설정: 확정되면 여기만 고칩니다 ===== */
+var CFG={
+  qaN:2, qaDays:14, days:3,
+  items:[
+    {name:"기본: 상세 보고서 + 맞춤 해석 + 질문 답변 2회", price:"50,000원", desc:"대부분의 분께 권하는 구성입니다."},
+    {name:"추가: 음성 해설", price:"+20,000원", desc:"정필 수심명이 직접 녹음한 15~20분 해석 mp3"}
+  ],
+  /* 신청 창구 3곳: 주소를 넣은 곳만 버튼으로 보입니다 */
+  /* 제휴 전용 혜택: 주소 끝에 ?ref=코드 또는 ?coupon=코드 로 들어오면 안내 카드가 보입니다 */
+  partners:{
+    mangomarket:{name:"검은망고", code:"MANGO", benefit:"질문 답변 1회 추가(총 3회)"}
+  },
+  apply:[
+    {label:"카카오톡 채널로 신청", url:""},   /* 예: https://pf.kakao.com/_xxxx/chat */
+    {label:"네이버 폼으로 신청", url:""},     /* 예: https://naver.me/xxxx */
+    {label:"이메일로 신청 (schopenj@hanmail.net)", url:"mailto:schopenj@hanmail.net?subject=%EC%97%90%EB%8B%88%EC%96%B4%EA%B7%B8%EB%9E%A8%20%EC%83%81%EC%84%B8%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%8B%A0%EC%B2%AD&body=%EC%9B%90%ED%95%98%EB%8A%94%20%EC%83%81%ED%92%88%3A%20%28%EA%B8%B0%EB%B3%B8%20/%20%EA%B8%B0%EB%B3%B8%20%2B%20%EC%9D%8C%EC%84%B1%20%ED%95%B4%EC%84%A4%29%0A%EA%B2%80%EC%82%AC%20%EB%B0%A9%EB%B2%95%3A%20%28%EB%AC%B4%EB%A3%8C%20%EC%95%B1%20/%20%EC%A0%95%EC%8B%9D%20%EA%B2%80%EC%82%AC%EC%A7%80%29%0A%EB%B3%B4%EA%B3%A0%EC%84%9C%EC%97%90%20%EC%93%B8%20%ED%98%B8%EC%B9%AD%3A%0A%EC%9D%91%EB%8B%B5%20%EC%BD%94%EB%93%9C%28%EB%AC%B4%EB%A3%8C%20%EC%95%B1%EC%9D%BC%20%EB%95%8C%29%3A%0A%EC%A0%9C%ED%9C%B4%20%EC%BD%94%EB%93%9C%28%EC%9E%88%EC%9C%BC%EB%A9%B4%29%3A%0A"}
+  ]
+};
+document.getElementById("qaN").textContent=CFG.qaN;
+document.getElementById("qaDays").textContent=CFG.qaDays;
+document.getElementById("days").textContent=CFG.days;
+document.getElementById("price").innerHTML=CFG.items.map(function(x){return '<b>'+x.name+'</b><span>'+x.price+'</span><small>'+x.desc+'</small>';}).join("");
+(function(){
+  var q=new URLSearchParams(location.search),k=(q.get("ref")||q.get("coupon")||"").toLowerCase(),pt=null;
+  for(var id in CFG.partners){var x=CFG.partners[id];if(k===id||k===x.code.toLowerCase())pt=x;}
+  if(!pt)return;
+  document.getElementById("pTitle").textContent=pt.name+" 전용 혜택";
+  document.getElementById("pBody").textContent=pt.name+"에서 오셨군요. 신청할 때 코드 '"+pt.code+"'를 함께 적어 주시면 이 혜택을 드립니다: "+pt.benefit;
+  document.getElementById("partner").hidden=false;
+})();
+var AP=CFG.apply.filter(function(a){return a.url;});
+document.getElementById("apply").innerHTML=AP.length?AP.map(function(a,i){return '<a class="btn'+(i?' sub':'')+'" href="'+a.url+'" target="_blank" rel="noopener">'+a.label+'</a>';}).join(""):'<div class="note">신청 창구를 준비하고 있습니다.</div>';
+</script>
+</body></html>
